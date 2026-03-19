@@ -43,7 +43,7 @@ public class Bai4 {
 
         System.out.println("---------------------------");
         if (dp[k] == -1) {
-            System.out.println("Khon tim thay day con nao co tong bang " + k);
+            System.out.println("Khong tim thay day con nao co tong bang " + k);
         } else {
             List<Integer> result = new ArrayList<>();
             int currentSum = k;
@@ -56,7 +56,7 @@ public class Bai4 {
             
             Collections.reverse(result);
             
-            System.out.println("Ket qua day con dai nhat co tong bang: + k");
+            System.out.println("Ket qua day con dai nhat co tong bang: " + k);
             for (int num : result) {
                 System.out.print(num + " ");
             }
